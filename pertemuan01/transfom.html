@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        display: flex;
+        flex-wrap: wrap; /* Izinkan elemen membungkus ke baris baru */
+        justify-content: center;
+        align-items: flex-start; /* Sesuaikan dengan tinggi konten */
+        min-height: 100vh;
+        background-color: #f0f2f5;
+        padding: 20px;
+        box-sizing: border-box; /* Sertakan padding dalam total lebar/tinggi */
+      }
+
+      .box-container {
+        border: 1px solid #ccc;
+        padding: 10px;
+        margin: 15px;
+        background-color: #fff;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        width: 250px; /* Lebar tetap untuk kontainer */
+      }
+
+      .box {
+        width: 100px;
+        height: 100px;
+        background-color: #007bff;
+        margin: 30px auto; /* Pusatkan kotak */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-weight: bold;
+        font-size: 1.2em;
+        border-radius: 5px;
+        transition: transform 0.3s ease-in-out; /* Animasi transisi saat hover */
+      }
+
+      h3 {
+        color: #333;
+        margin-bottom: 15px;
+        font-size: 1.3em;
+      }
+      .box.translate:hover {
+        transform: translate(20px, 10px);
+        background-color: rgb(4, 202, 24);
+      }
+
+      .box.rotate:hover {
+        transform: rotate(180deg);
+        background-color: rgb(2, 110, 51);
+      }
+      .box.scale:hover {
+        transform: scale(1.2);
+        background-color: rgb(1, 177, 77);
+      }
+      .box-container.transform-3d {
+        perspective: 1000px; /* Jarak pandang dari elemen */
+      }
+
+      .box.rotate3d:hover {
+        transform: rotateX(60deg) rotateY(30deg);
+        background-color: #fd7e14;
+      }
+
+      .box.translateZ:hover {
+        transform: translateZ(100px); /* Geser ke depan 100px */
+        background-color: #e83e8c;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box-container">
+      <h3>Translate(x.y)</h3>
+      <div class="box translate">geser</div>
+    </div>
+    <div class="box-container">
+      <h3>Rotate</h3>
+      <div class="box rotate">Rotate</div>
+    </div>
+    <div class="box-container">
+      <h3>scale</h3>
+      <div class="box scale">scale</div>
+    </div>
+    <div class="box-container">
+      <h3>rotate3d</h3>
+      <div class="box rotate3d">Rotate3d</div>
+    </div>
+  </body>
+</html>

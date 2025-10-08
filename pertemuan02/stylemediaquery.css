@@ -1,0 +1,17 @@
+/* untuk layar mobile */
+:root {
+  --warna-utama: #000b58;
+  --warnah-secon: #e9b3fb;
+  --texs-color: #000000;
+  --card-radius: 12px;
+  --card-padding: 20px;
+  --card-width: clamp(250px, 30%, 400px);
+}
+
+@media (max-width: 600px) {
+  content {
+    grid-template-columns: 1fr;
+  }
+}
+@media (min-width: 601px) and (max-width: 800px) {
+}

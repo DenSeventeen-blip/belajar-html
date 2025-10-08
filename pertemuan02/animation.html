@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>animation</title>
+    <link rel="stylesheet" href="stylemediaquery.css" />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 40px;
+        background: #f9f9f9;
+      }
+
+      h1 {
+        margin-bottom: 30px;
+      }
+
+      .container {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .box {
+        width: 100px;
+        height: 100px;
+        background: steelblue;
+        color: white;
+        font-weight: bold;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 8px;
+      }
+      @keyframes movebox {
+        0% {
+          transform: translateX(0);
+          background: var(--warna-utama);
+        }
+        50% {
+          transform: translateX(50px);
+          background: var(--warna-utama);
+        }
+        100% {
+          transform: translateX(0);
+          background: var(--warna-utama);
+        }
+      }
+      .durasi {
+        animation: movebox 2s ease-in-out;
+      }
+      .interaksi {
+        animation: movebox 2s ease-in-out infinite;
+      }
+      .direktion {
+        animation: movebox 2s ease-in-out 4 alternate;
+      }
+      .fill {
+        animation: movebox 2s ease-in-out 4 forwards;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box durasi">durasi</div>
+      <div class="box interaksi">interaksi</div>
+      <div class="box direktion">direktion</div>
+      <div class="box fill">fill</div>
+    </div>
+  </body>
+</html>

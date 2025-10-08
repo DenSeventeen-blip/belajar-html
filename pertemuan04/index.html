@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <label for="name">Nama:</label>
+    <input type="text" name="name" id="name" />
+    <label for="alamat">Alamat:</label>
+    <input type="text" name="alamat" id="alamat" />
+    <label for="usia">Usia:</label>
+    <input type="number" name="usia" id="usia" />
+    <button onclick="getName()">Submit</button>
+    <!-- penerapan const -->
+    <h2>hitung luas lingkaran</h2>
+    <label for="radius">jari-jari lingkaran (r):</label>
+    <input type="number" id="radius" placeholder="masukkan nilai jari-jari" />
+    <button onclick="hitungluas()">hitungluas</button>
+    <p id="result"></p>
+
+    <h2>Cek Umur</h2>
+    <label for="umur">Masukkan Umur:</label>
+    <input type="number" id="umur" placeholder="Contoh: 18" />
+    <button onclick="cekUmur()">Cek</button>
+    <p id="hasilUmur"></p>
+
+    <h2>cek harga belanja</h2>
+    <form action="formdiskon">
+      <label> <input type="checkbox" id="isMember" />apakah anda member?</label>
+      <label> <input type="checkbox" id="kantong" />apakah anda membawa kantong?</label>
+      <br /><br />
+      <label for="totalBelanja">Total Belanja (Rp):</label>
+      <input type="number" id="totalBelanja" placeholder="masukkan total belanja" />
+      <br /><br />
+      <button type="button" onclick="cekDiskon()">Cek Diskon</button>
+    </form>
+    <p id="hasilDiskon"></p>
+
+    <script>
+      function hitungluas() {
+        const pi = 3.14; // constan pi
+        const radius = document.getElementById("radius").value; //   mengambil input jari-jari
+        if (radius && radius > 0) {
+          // cek apakah input valid
+          const luas = pi * radius * radius; // menghitung luas lingkaran
+
+          document.getElementById("result").innerText = `luas lingkaran: ${luas.toFixed(2)}`;
+          // tampilkan hasil
+          window.alert(`Luas lingkaran: ${luas.toFixed(2)}`);
+        } else {
+          document.getElementById("result").innerText = "masukkan jari jari yang valid";
+          window.alert("masukkan jari jari yang valid");
+        }
+      }
+    </script>
+
+    <script src="index.js"></script>
+  </body>
+</html>

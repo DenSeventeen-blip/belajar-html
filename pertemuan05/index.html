@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pertwmuan 05</title>
+  </head>
+  <body>
+    <h1>contoh switch case di js</h1>
+    <div id="output"></div>
+    <script>
+      // contoh switch case sederhana
+      function contohHari() {
+        let hari = "senin";
+        let bulan = "januari";
+        let pesan;
+
+        switch (hari + " " + bulan) {
+          case "senin januari":
+            pesan = "awal hari kursus";
+            break;
+          case "rabu januari":
+            pesan = "hari ke dua kursus";
+            break;
+          case "jumat januari":
+            pesan = " hari ke tiga kursus";
+            break;
+          default:
+            pesan = "hari biasa";
+        }
+        return "contoh hari :" + pesan;
+      }
+      function contohNested() {
+        let kategori = "makanan";
+        let item = "bakso";
+        let pesan;
+
+        switch (kategori) {
+          case "makanan":
+            switch (item) {
+              // case pertama
+              case "bakso":
+                pesan = "harga bakso Rp:10.000";
+                break;
+              case "sate":
+                pesan = "harga sate Rp:20.000";
+                break;
+              case "nasi goreng":
+                pesan = "harga nasi goreng Rp:15.000";
+                break;
+            }
+            break;
+          // case kedua
+          case " minuman":
+            switch (item) {
+              case "kopi":
+                pesan = " harga kopi Rp:5.000";
+                break;
+              case "susu":
+                pesan = " harga kopi Rp:10.000";
+                break;
+              case "Teh":
+                pesan = " harga kopi Rp:5.000";
+                break;
+            }
+            break;
+          // case ke tiga
+          case " pakaian":
+            switch (item) {
+              case "topi":
+                pesan = " harga kopi Rp:25.000";
+                break;
+              case "celana":
+                pesan = " harga kopi Rp:80.000";
+                break;
+              case "baju":
+                pesan = " harga kopi Rp:50.000";
+                break;
+            }
+          default:
+            pesan = "item yang anda masukkan salah";
+        }
+        return "contoh nested =" + pesan;
+      }
+      //   pemanggilan
+      document.getElementById("output").innerHTML = `
+      <p>${contohHari()}<p>;
+        <p>${contohNested()}<P>;`;
+    </script>
+  </body>
+</html>

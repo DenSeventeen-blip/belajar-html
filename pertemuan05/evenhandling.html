@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>contoh handling</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      .kotak {
+        width: 200px;
+        height: 100px;
+        background: lightblue;
+        margin-top: 10px;
+        text-align: center;
+        line-height: 100px;
+      }
+      .highlight {
+        background: orange;
+      }
+    </style>
+  </head>
+  <body>
+    <!--  1 contoh onclick -->
+    <button onclick="klikTombol()">click saya (onclick)</button>
+    <p id="pesanklik"></p>
+
+    <!--  2 contoh onchange -->
+    <label>pilih warnah</label>
+    <select id="pilihanWarna" onchange="ubahWarnah()">
+      <option value="orange">orange</option>
+      <option value="red">red</option>
+      <option value="white">white</option>
+      <option value="blue">blue</option>
+    </select>
+    <div id="kotakWarna" class="kotak">kotak warna</div>
+
+    <!-- 3 contoh onmouseover % onmouseout -->
+    <div id="hoverbox" class="kotak" onmouseover="hoverMasuk()" onmouseout="hoverKeluar()">Arahkan mouse ke box</div>
+
+    <script src="index.js"></script>
+  </body>
+</html>

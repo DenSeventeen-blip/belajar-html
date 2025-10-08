@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>animasi gabungan</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 40px;
+        background: #f5f5f5;
+      }
+
+      h1 {
+        margin-bottom: 30px;
+      }
+
+      .box {
+        width: 100px;
+        height: 100px;
+        background: steelblue;
+        margin: 40px auto;
+        border-radius: 12px;
+
+        /* Gabungan properti animasi */
+        animation-name: moveBox; /* nama keyframes */
+        animation-duration: 3s; /* lama animasi tiap siklus */
+        animation-iteration-count: 4; /* animasi jalan 4 kali */
+        animation-direction: alternate; /* maju → balik → maju */
+        animation-fill-mode: forwards; /* posisi terakhir tetap setelah selesai */
+      }
+      @keyframes moveBox {
+        0% {
+          transform: translateX(0);
+        }
+
+        50% {
+          transform: translateX(50px);
+        }
+        100% {
+          transform: translateY(100px);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>contoh gabungan animasi</h1>
+    <div class="box">animasi gabungan</div>
+  </body>
+</html>
