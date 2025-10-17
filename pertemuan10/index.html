@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>crud sederhana</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <form id="form">
+      <input type="text" id="nama" placeholder="Masukkan Nama" required />
+      <input type="text" id="alamat" placeholder="Masukkan Alamat" required />
+      <input type="number" id="nomor" placeholder="Masukkan Nomor" required />
+      <button type="submit">Tambah</button>
+    </form>
+
+    <table>
+      <thead>
+        <th>No</th>
+        <th>Nama</th>
+        <th>Alamat</th>
+        <th>Nomor</th>
+      </thead>
+
+      <tbody id="tableData"></tbody>
+    </table>
+
+    <script src="index.js"></script>
+  </body>
+</html>
